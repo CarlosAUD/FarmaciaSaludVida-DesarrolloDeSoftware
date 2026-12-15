@@ -1,3 +1,18 @@
+server:
+  port: 8080
+
 spring:
   application:
     name: TareaSemana1
+  datasource:
+    url: jdbc:postgresql://localhost:5432/farmacia_salud_vida_db
+    username: postgres
+    password: 123456789
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
